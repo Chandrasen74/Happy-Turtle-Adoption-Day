@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Turtle-Adoption-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Turtle-Adoption-Day
 
+![Demo GIF of Happy-Turtle-Adoption-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Turtle-Adoption-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Turtle-Adoption-Day` is a HTML/CSS/JavaScript project.
